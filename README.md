@@ -1,6 +1,6 @@
 # dsh-repeat-stop
 
-> **DSH 0.3.0-rc.1:** verified against DeepSeek Harness `0.3.0-rc.1` (`engines.dsh: ^0.3.0-rc.1`).
+> **DSH 0.3.0-rc.2:** verified against DeepSeek Harness `0.3.0-rc.2` (`engines.dsh: ^0.3.0-rc.2`).
 
 DeepSeek Harness plugin: **hard-stop** consecutive identical tool calls (same tool + same arguments).
 
@@ -26,8 +26,8 @@ Suite diagram and version snapshot: [dsh-wsl-kit](https://github.com/173787247/d
 | Field | Value |
 |-------|-------|
 | **Plugin** | `dsh-repeat-stop` **0.1.2** |
-| **Minimum dsh** | ≥ **0.3.0-rc.1** (web UI one-shot `?token=` on Windows relay `:3081`) |
-| **Latest verified** | See [dsh-wsl-kit Compatibility](https://github.com/173787247/dsh-wsl-kit#compatibility-2026-09) (currently **`0.3.0-rc.1`**) — single source of truth for the suite |
+| **Minimum dsh** | ≥ **0.3.0-rc.2** (web UI one-shot `?token=` on Windows relay `:3081`) |
+| **Latest verified** | See [dsh-wsl-kit Compatibility](https://github.com/173787247/dsh-wsl-kit#compatibility-2026-09) (currently **`0.3.0-rc.2`**) — single source of truth for the suite |
 | **Kit set** | `daily` (also in `github` / `full`; fetch+net also in `llm`) |
 | **Cloud Flash** | Use model id **`deepseek-flash`** (V4.1 Flash) in `~/.dsh/settings.yaml` / `llm-deepseek` — not configured by this plugin |
 | **Agent Teams** | Core support in dsh rc.2 (named subagents + shared task board); the old experimental profile is retired. Not required here |

@@ -1,6 +1,6 @@
 # dsh-repeat-stop
 
-> **DSH 0.3.0-rc.1：** 已适配 DeepSeek Harness `0.3.0-rc.1`（`engines.dsh: ^0.3.0-rc.1`）。
+> **DSH 0.3.0-rc.2：** 已适配 DeepSeek Harness `0.3.0-rc.2`（`engines.dsh: ^0.3.0-rc.2`）。
 
 DeepSeek Harness 插件：**硬拦截**连续相同的工具调用（同一工具 + 同一参数）。
 
@@ -26,8 +26,8 @@ flowchart LR
 | 项 | 值 |
 |----|----|
 | **插件** | `dsh-repeat-stop` **0.1.2** |
-| **最低 dsh** | ≥ **0.3.0-rc.1**（Windows 中继 `:3081` 一次性 `?token=`） |
-| **最新验证** | 以 [dsh-wsl-kit 兼容性](https://github.com/173787247/dsh-wsl-kit#compatibility-2026-09) 为准（当前 **`0.3.0-rc.1`**）— 套件唯一真源 |
+| **最低 dsh** | ≥ **0.3.0-rc.2**（Windows 中继 `:3081` 一次性 `?token=`） |
+| **最新验证** | 以 [dsh-wsl-kit 兼容性](https://github.com/173787247/dsh-wsl-kit#compatibility-2026-09) 为准（当前 **`0.3.0-rc.2`**）— 套件唯一真源 |
 | **套件档位** | `daily`（亦含于 `github` / `full`；fetch+net 亦在 `llm`） |
 | **云端 Flash** | settings / `llm-deepseek` 使用 **`deepseek-flash`**（V4.1 Flash）；本插件不配置模型 id |
 | **Agent Teams** | dsh rc.2 由核心支持（具名子代理 + 共享任务板）；旧实验 profile 已退役。本插件不依赖 |
